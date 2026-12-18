@@ -1,4 +1,6 @@
-<img width="1024" height="1024" alt="OfficeOffline" src="https://github.com/user-attachments/assets/c6c8cdb8-6624-4a25-a889-022157d90527" />
+<p align="center">
+  <img width="150" alt="OfficeOffline" src="https://github.com/user-attachments/assets/c6c8cdb8-6624-4a25-a889-022157d90527" />
+</p>
 
 # Office Offline Installer
 

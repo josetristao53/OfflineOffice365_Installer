@@ -33,7 +33,6 @@ Interactive Batch script (`.bat`) for downloading and installing Microsoft Offic
    OfficeOffline/
    ├── Office.bat
    └── setup.exe
-
 5. Right-click `Office.bat` and select Run as administrator.
 
 6. Follow the on-screen menu to pick the edition, action, architecture, and apps.

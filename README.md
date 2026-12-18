@@ -29,10 +29,12 @@ Interactive Batch script (`.bat`) for downloading and installing Microsoft Offic
    OfficeOffline/
    ├── Office.bat
    └── setup.exe
-5.Right-click Office.bat and select Run as administrator.
-6.Follow the on-screen menu to pick the edition, action, architecture, and apps.
+5. Right-click `Office.bat` and select Run as administrator.
+6. Follow the on-screen menu to pick the edition, action, architecture, and apps.
 
 ## Notes
 Default language in the script is pt-pt (edit set "LANG_ID=pt-pt" near the top of Office.bat to change it).
+
 setup.exe is not included in this repository.
+
 This script does not activate Office licenses.

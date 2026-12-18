@@ -48,3 +48,7 @@ Default language in the script is pt-pt (edit set "LANG_ID=pt-pt" near the top o
 setup.exe is not included in this repository.
 
 This script does not activate Office licenses.
+
+## License
+
+This project is licensed under the MIT License — see the LICENSE file for details.

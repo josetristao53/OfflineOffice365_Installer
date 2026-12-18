@@ -51,4 +51,4 @@ This script does not activate Office licenses.
 
 ## License
 
-This project is licensed under the MIT License — see the LICENSE file for details.
+This project is licensed under the MIT License — see the [LICENSE](https://github.com/josetristao53/OfflineOffice365_Installer?tab=MIT-1-ov-file) file for details.

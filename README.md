@@ -1,6 +1,3 @@
-# OfflineOffice365_Installer
-Interactive batch script to download and install Microsoft Office offline using ODT.
-
 # Office Offline Installer
 
 Interactive Batch script (`.bat`) for downloading and installing Microsoft Office using the official **Office Deployment Tool (ODT)**.
